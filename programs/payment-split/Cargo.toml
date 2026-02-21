@@ -1,0 +1,25 @@
+# THIS IS THE FILE PATH
+
+[package]
+name = "payment-split"
+version = "0.1.0"
+description = "Payment splitting program"
+edition = "2021"
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "payment_split"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+idl-build = ["anchor-lang/idl-build"]
+default = []
+
+[dependencies]
+anchor-lang = "0.32.1"
